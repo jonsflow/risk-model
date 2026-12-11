@@ -1,82 +1,82 @@
 {
-  "generated": "2026-12-10T08:52:02.589228+00:00",
+  "generated": "2026-12-11T06:26:56.871453+00:00",
   "market_closed": false,
   "day_quality": {
-    "grade": "B",
+    "grade": "A",
     "scores": {
-      "total": 4,
+      "total": 6,
       "max": 8,
       "gap_range": {
-        "score": 1,
-        "has_gap": false,
+        "score": 2,
+        "has_gap": true,
         "has_pm_range": true,
-        "gap_pts": 2.14,
-        "gap_ratio": 0.45,
-        "gap_signed": -2.14,
-        "gap_pct": -0.3,
-        "median_gap": 4.73,
-        "prior_close": 724.36,
-        "est_open": 722.22,
-        "pm_range_ratio": 1.05,
-        "pm_range_today": 3.82,
+        "gap_pts": 4.87,
+        "gap_ratio": 1.18,
+        "gap_signed": -4.87,
+        "gap_pct": -0.67,
+        "median_gap": 4.11,
+        "prior_close": 724.75,
+        "est_open": 719.88,
+        "pm_range_ratio": 2.14,
+        "pm_range_today": 7.79,
         "pm_range_avg_20d": 3.63
       },
       "structure": {
         "score": 2,
         "regime": "Trending",
-        "day_type": "normal"
+        "day_type": "outside"
       },
       "adr": {
         "score": 0,
-        "adr_8d": 7.41,
-        "adr_20d": 11.53,
-        "ratio": 0.64
+        "adr_8d": 7.86,
+        "adr_20d": 11.82,
+        "ratio": 0.66
       },
       "alignment": {
-        "score": 1,
+        "score": 2,
         "detail": {
-          "SPY": "flat",
-          "QQQ": "flat",
-          "IWM": "flat"
+          "SPY": "down",
+          "QQQ": "down",
+          "IWM": "down"
         }
       },
       "has_data": true
     },
-    "posture_factor": 0.5
+    "posture_factor": 1.0
   },
   "day_realized": {
-    "grade": "B",
-    "total": 4,
+    "grade": "A+",
+    "total": 7,
     "max": 8,
-    "range": 13.09,
-    "range_pct": 1.83,
-    "atr_multiple": 0.9,
-    "expansion": "normal",
-    "close_location": 0.78,
-    "trend_day": false,
-    "day_type": "outside",
+    "range": 22.83,
+    "range_pct": 3.25,
+    "atr_multiple": 1.53,
+    "expansion": "expansion",
+    "close_location": 0.03,
+    "trend_day": true,
+    "day_type": "normal",
     "orb_breached": true,
     "orb_hit_t1": false,
     "gap_filled": true,
     "scores": {
-      "range": 1,
-      "direction": 1,
+      "range": 3,
+      "direction": 2,
       "follow_through": 2
     },
-    "forecast_grade": "B",
-    "forecast_total": 4,
-    "verdict": "Ordinary range day"
+    "forecast_grade": "A",
+    "forecast_total": 6,
+    "verdict": "Trend day \u2014 directional follow-through"
   },
   "regime": {
     "label": "Trending",
     "direction": "down",
     "atr_trend": "normal",
     "index_alignment": "aligned",
-    "day_type": "normal",
+    "day_type": "outside",
     "expansion": {
-      "expanding": false,
+      "expanding": true,
       "basis": "realized_range",
-      "atr_multiple": 0.9
+      "atr_multiple": 1.53
     },
     "favored": {
       "patterns": [
@@ -90,47 +90,151 @@
   },
   "symbols": {
     "SPY": {
-      "date": "2026-12-09",
-      "open": 722.22,
-      "high": 727.64,
-      "low": 714.55,
-      "close": 724.75,
-      "volume": 46348000,
-      "volume_above_20d": false,
-      "atr_14": 14.94,
-      "atr_20d_avg": 15.19,
+      "date": "2026-12-10",
+      "open": 717.96,
+      "high": 725.58,
+      "low": 702.75,
+      "close": 703.5,
+      "volume": 69569000,
+      "volume_above_20d": true,
+      "atr_14": 14.84,
+      "atr_20d_avg": 15.32,
       "atr_above_avg": true,
       "preopen": {
-        "prior_close": 724.36,
-        "rsi_14": 43.7,
-        "macd_histogram": -1.8713,
+        "prior_close": 724.75,
+        "rsi_14": 43.9,
+        "macd_histogram": -3.2098,
         "above_ma_20": false,
         "volume_above_20d": false,
         "pm_range_active": true,
         "squeeze": {
           "status": "strong",
-          "momentum": -0.8947,
-          "momentum_increasing": false
+          "momentum": 0.2717,
+          "momentum_increasing": true
         },
         "rsi_divergence": {
           "signal": "none",
           "description": "No divergence"
         },
-        "atr_14": 14.6
+        "atr_14": 14.94
       },
-      "rsi_14": 43.9,
-      "macd_line": 11.2295,
-      "macd_signal": 14.4393,
-      "macd_histogram": -3.2098,
-      "ma_20": 730.7,
+      "rsi_14": 35.7,
+      "macd_line": 8.8557,
+      "macd_signal": 13.3226,
+      "macd_histogram": -4.4668,
+      "ma_20": 727.88,
       "above_ma_20": false,
-      "gap_pct": -0.3,
+      "gap_pct": -0.94,
+      "gap_type": "down",
+      "gap_significant": true,
+      "gap_strong": true,
+      "median_overnight_gap": 4.11,
+      "outside_day": false,
+      "outside_day_direction": "none",
+      "patterns": {
+        "orb_qualified": true,
+        "gap_fill_candidate": true,
+        "gap_continuation_candidate": true,
+        "outside_day": false
+      },
+      "engulfing": "none",
+      "squeeze": {
+        "status": "none",
+        "momentum": -8.0382,
+        "momentum_increasing": true
+      },
+      "vwap": {
+        "vwap": 710.37,
+        "above_vwap": false,
+        "distance_pct": -0.98
+      },
+      "rsi_divergence": {
+        "signal": "none",
+        "description": "No divergence"
+      },
+      "eod_outcome": {
+        "orb_high": 725.58,
+        "orb_low": 713.4,
+        "orb_breached_up": false,
+        "orb_breached_down": true,
+        "orb_breached": true,
+        "orb_direction": "down",
+        "orb_hit_t1": false,
+        "gap_filled": true,
+        "day_range": 22.83,
+        "day_range_pct": 3.25,
+        "day_atr_multiple": 1.54
+      },
+      "prior_setups": [
+        {
+          "pattern": "Outside Day",
+          "direction": "up",
+          "entry": 727.64,
+          "stop": 714.55,
+          "t1": 747.28,
+          "triggered": false,
+          "stop_hit": false,
+          "hit_t1": false,
+          "hit_t2": false
+        }
+      ],
+      "adr_20d": 11.82,
+      "adr_8d": 7.86,
+      "prev_range": 13.09,
+      "day_type": "normal",
+      "premarket": {
+        "high": 724.75,
+        "low": 716.96,
+        "close": 717.33
+      },
+      "last_hour": {
+        "high": 706.43,
+        "low": 702.75,
+        "close": 703.42
+      }
+    },
+    "QQQ": {
+      "date": "2026-12-10",
+      "open": 646.71,
+      "high": 657.43,
+      "low": 631.66,
+      "close": 632.6,
+      "volume": 57969800,
+      "volume_above_20d": true,
+      "atr_14": 20.03,
+      "atr_20d_avg": 21.05,
+      "atr_above_avg": true,
+      "preopen": {
+        "prior_close": 653.69,
+        "rsi_14": 45.9,
+        "macd_histogram": -5.5074,
+        "above_ma_20": false,
+        "volume_above_20d": false,
+        "pm_range_active": true,
+        "squeeze": {
+          "status": "normal",
+          "momentum": 7.0907,
+          "momentum_increasing": true
+        },
+        "rsi_divergence": {
+          "signal": "none",
+          "description": "No divergence"
+        },
+        "atr_14": 20.49
+      },
+      "rsi_14": 40.1,
+      "macd_line": 8.1123,
+      "macd_signal": 14.3314,
+      "macd_histogram": -6.2191,
+      "ma_20": 653.75,
+      "above_ma_20": false,
+      "gap_pct": -1.07,
       "gap_type": "down",
       "gap_significant": true,
       "gap_strong": false,
-      "median_overnight_gap": 4.11,
+      "median_overnight_gap": 6.59,
       "outside_day": true,
-      "outside_day_direction": "up",
+      "outside_day_direction": "down",
       "patterns": {
         "orb_qualified": false,
         "gap_fill_candidate": true,
@@ -139,377 +243,309 @@
       },
       "engulfing": "none",
       "squeeze": {
-        "status": "strong",
-        "momentum": -3.7774,
-        "momentum_increasing": false
+        "status": "none",
+        "momentum": -10.5981,
+        "momentum_increasing": true
       },
       "vwap": {
-        "vwap": 722.28,
-        "above_vwap": true,
-        "distance_pct": 0.33
+        "vwap": 641.77,
+        "above_vwap": false,
+        "distance_pct": -1.46
       },
       "rsi_divergence": {
         "signal": "none",
         "description": "No divergence"
       },
       "eod_outcome": {
-        "orb_high": 727.64,
-        "orb_low": 721.95,
+        "orb_high": 657.43,
+        "orb_low": 643.2,
         "orb_breached_up": false,
         "orb_breached_down": true,
         "orb_breached": true,
         "orb_direction": "down",
         "orb_hit_t1": false,
         "gap_filled": true,
-        "day_range": 13.09,
-        "day_range_pct": 1.83,
-        "day_atr_multiple": 0.88
+        "day_range": 25.77,
+        "day_range_pct": 4.08,
+        "day_atr_multiple": 1.29
       },
-      "prior_setups": [],
-      "adr_20d": 11.53,
-      "adr_8d": 7.41,
-      "prev_range": 6.46,
+      "prior_setups": [
+        {
+          "pattern": "Outside Day",
+          "direction": "up",
+          "entry": 655.39,
+          "stop": 641.4,
+          "t1": 676.37,
+          "triggered": true,
+          "stop_hit": true,
+          "hit_t1": false,
+          "hit_t2": false
+        }
+      ],
+      "adr_20d": 15.32,
+      "adr_8d": 10.12,
+      "prev_range": 13.99,
       "day_type": "outside",
       "premarket": {
-        "high": 723.98,
-        "low": 720.16,
-        "close": 723.84
+        "high": 652.37,
+        "low": 644.07,
+        "close": 646.48
       },
       "last_hour": {
-        "high": 724.96,
-        "low": 714.55,
-        "close": 724.63
-      }
-    },
-    "QQQ": {
-      "date": "2026-12-09",
-      "open": 646.68,
-      "high": 655.39,
-      "low": 641.4,
-      "close": 653.69,
-      "volume": 44451600,
-      "volume_above_20d": false,
-      "atr_14": 20.49,
-      "atr_20d_avg": 20.93,
-      "atr_above_avg": false,
-      "preopen": {
-        "prior_close": 649.73,
-        "rsi_14": 44.5,
-        "macd_histogram": -4.905,
-        "above_ma_20": false,
-        "volume_above_20d": false,
-        "pm_range_active": false,
-        "squeeze": {
-          "status": "strong",
-          "momentum": -1.182,
-          "momentum_increasing": false
-        },
-        "rsi_divergence": {
-          "signal": "none",
-          "description": "No divergence"
-        },
-        "atr_14": 20.18
-      },
-      "rsi_14": 45.9,
-      "macd_line": 10.3788,
-      "macd_signal": 15.8862,
-      "macd_histogram": -5.5074,
-      "ma_20": 656.64,
-      "above_ma_20": false,
-      "gap_pct": -0.47,
-      "gap_type": "down",
-      "gap_significant": false,
-      "gap_strong": false,
-      "median_overnight_gap": 6.93,
-      "outside_day": true,
-      "outside_day_direction": "up",
-      "patterns": {
-        "orb_qualified": false,
-        "gap_fill_candidate": false,
-        "gap_continuation_candidate": false,
-        "outside_day": true
-      },
-      "engulfing": "none",
-      "squeeze": {
-        "status": "strong",
-        "momentum": 2.1109,
-        "momentum_increasing": false
-      },
-      "vwap": {
-        "vwap": 649.76,
-        "above_vwap": true,
-        "distance_pct": 0.62
-      },
-      "rsi_divergence": {
-        "signal": "none",
-        "description": "No divergence"
-      },
-      "eod_outcome": {
-        "orb_high": 655.39,
-        "orb_low": 646.49,
-        "orb_breached_up": false,
-        "orb_breached_down": true,
-        "orb_breached": true,
-        "orb_direction": "down",
-        "orb_hit_t1": false,
-        "gap_filled": true,
-        "day_range": 13.99,
-        "day_range_pct": 2.18,
-        "day_atr_multiple": 0.68
-      },
-      "prior_setups": [],
-      "adr_20d": 15.31,
-      "adr_8d": 10.2,
-      "prev_range": 8.21,
-      "day_type": "outside",
-      "premarket": {
-        "high": 650.22,
-        "low": 645.65,
-        "close": 646.64
-      },
-      "last_hour": {
-        "high": 654.04,
-        "low": 641.4,
-        "close": 653.81
+        "high": 636.39,
+        "low": 631.67,
+        "close": 632.42
       }
     },
     "IWM": {
-      "date": "2026-12-09",
-      "open": 270.53,
-      "high": 273.32,
-      "low": 268.42,
-      "close": 272.44,
-      "volume": 26438800,
+      "date": "2026-12-10",
+      "open": 269.73,
+      "high": 270.51,
+      "low": 263.9,
+      "close": 264.13,
+      "volume": 32177700,
       "volume_above_20d": true,
-      "atr_14": 5.37,
-      "atr_20d_avg": 5.8,
-      "atr_above_avg": false,
+      "atr_14": 5.41,
+      "atr_20d_avg": 5.81,
+      "atr_above_avg": true,
       "preopen": {
-        "prior_close": 270.49,
-        "rsi_14": 45.5,
-        "macd_histogram": -1.1018,
-        "above_ma_20": false,
-        "volume_above_20d": false,
-        "pm_range_active": false,
+        "prior_close": 272.44,
+        "rsi_14": 48.2,
+        "macd_histogram": -1.6095,
+        "above_ma_20": true,
+        "volume_above_20d": true,
+        "pm_range_active": true,
         "squeeze": {
-          "status": "weak",
-          "momentum": -2.0151,
-          "momentum_increasing": false
+          "status": "normal",
+          "momentum": 1.9146,
+          "momentum_increasing": true
         },
         "rsi_divergence": {
-          "signal": "bullish",
-          "description": "Price LL, RSI HL"
+          "signal": "both",
+          "description": "Bullish + bearish divergence"
         },
-        "atr_14": 5.34
+        "atr_14": 5.37
       },
-      "rsi_14": 48.2,
-      "macd_line": 2.0123,
-      "macd_signal": 3.6218,
-      "macd_histogram": -1.6095,
-      "ma_20": 272.03,
-      "above_ma_20": true,
-      "gap_pct": 0.01,
-      "gap_type": "none",
-      "gap_significant": false,
-      "gap_strong": false,
+      "rsi_14": 39.2,
+      "macd_line": 0.9577,
+      "macd_signal": 3.089,
+      "macd_histogram": -2.1313,
+      "ma_20": 271.08,
+      "above_ma_20": false,
+      "gap_pct": -0.99,
+      "gap_type": "down",
+      "gap_significant": true,
+      "gap_strong": true,
       "median_overnight_gap": 0.93,
-      "outside_day": true,
-      "outside_day_direction": "up",
+      "outside_day": false,
+      "outside_day_direction": "none",
       "patterns": {
         "orb_qualified": false,
-        "gap_fill_candidate": false,
-        "gap_continuation_candidate": false,
-        "outside_day": true
+        "gap_fill_candidate": true,
+        "gap_continuation_candidate": true,
+        "outside_day": false
       },
       "engulfing": "none",
       "squeeze": {
-        "status": "normal",
-        "momentum": 0.7959,
-        "momentum_increasing": false
+        "status": "none",
+        "momentum": -3.5592,
+        "momentum_increasing": true
       },
       "vwap": {
-        "vwap": 271.03,
-        "above_vwap": true,
-        "distance_pct": 0.52
+        "vwap": 266.65,
+        "above_vwap": false,
+        "distance_pct": -0.93
       },
       "rsi_divergence": {
-        "signal": "both",
-        "description": "Bullish + bearish divergence"
+        "signal": "none",
+        "description": "No divergence"
       },
       "eod_outcome": {
-        "orb_high": 273.32,
-        "orb_low": 270.25,
+        "orb_high": 270.51,
+        "orb_low": 266.79,
         "orb_breached_up": false,
         "orb_breached_down": true,
         "orb_breached": true,
         "orb_direction": "down",
         "orb_hit_t1": false,
         "gap_filled": false,
-        "day_range": 4.9,
-        "day_range_pct": 1.83,
-        "day_atr_multiple": 0.91
+        "day_range": 6.61,
+        "day_range_pct": 2.5,
+        "day_atr_multiple": 1.22
       },
-      "prior_setups": [],
-      "adr_20d": 4.53,
-      "adr_8d": 3.49,
-      "prev_range": 3.14,
-      "day_type": "outside",
+      "prior_setups": [
+        {
+          "pattern": "Outside Day",
+          "direction": "up",
+          "entry": 273.32,
+          "stop": 268.42,
+          "t1": 280.67,
+          "triggered": false,
+          "stop_hit": false,
+          "hit_t1": false,
+          "hit_t2": false
+        }
+      ],
+      "adr_20d": 4.6,
+      "adr_8d": 3.69,
+      "prev_range": 4.9,
+      "day_type": "normal",
       "premarket": {
-        "high": 270.55,
-        "low": 269.95,
-        "close": 270.54
+        "high": 272.73,
+        "low": 269.11,
+        "close": 269.38
       },
       "last_hour": {
-        "high": 272.58,
-        "low": 268.6,
-        "close": 272.45
+        "high": 265.15,
+        "low": 263.9,
+        "close": 264.16
       }
     },
     "SMH": {
-      "date": "2026-12-09",
-      "open": 422.18,
-      "high": 436.11,
-      "low": 419.87,
-      "close": 435.76,
-      "volume": 7860700,
+      "date": "2026-12-10",
+      "open": 428.28,
+      "high": 439.19,
+      "low": 413.11,
+      "close": 413.49,
+      "volume": 9779000,
       "volume_above_20d": false,
-      "atr_14": 28.79,
-      "atr_20d_avg": 29.45,
+      "atr_14": 28.32,
+      "atr_20d_avg": 29.59,
       "atr_above_avg": true,
       "preopen": {
-        "prior_close": 422.91,
-        "rsi_14": 39.7,
-        "macd_histogram": -5.4967,
+        "prior_close": 435.76,
+        "rsi_14": 43.0,
+        "macd_histogram": -6.3705,
         "above_ma_20": false,
         "volume_above_20d": false,
         "pm_range_active": true,
         "squeeze": {
           "status": "weak",
-          "momentum": -4.5332,
-          "momentum_increasing": false
+          "momentum": 12.3108,
+          "momentum_increasing": true
         },
         "rsi_divergence": {
-          "signal": "bullish",
-          "description": "Price LL, RSI HL"
+          "signal": "none",
+          "description": "No divergence"
         },
-        "atr_14": 28.82
+        "atr_14": 28.79
       },
-      "rsi_14": 43.0,
-      "macd_line": 21.2475,
-      "macd_signal": 27.618,
-      "macd_histogram": -6.3705,
-      "ma_20": 451.88,
+      "rsi_14": 39.0,
+      "macd_line": 19.1381,
+      "macd_signal": 25.922,
+      "macd_histogram": -6.7839,
+      "ma_20": 447.21,
       "above_ma_20": false,
-      "gap_pct": -0.17,
+      "gap_pct": -1.72,
       "gap_type": "down",
-      "gap_significant": false,
+      "gap_significant": true,
       "gap_strong": false,
-      "median_overnight_gap": 11.28,
-      "outside_day": false,
-      "outside_day_direction": "none",
+      "median_overnight_gap": 9.54,
+      "outside_day": true,
+      "outside_day_direction": "down",
       "patterns": {
         "orb_qualified": false,
-        "gap_fill_candidate": false,
+        "gap_fill_candidate": true,
         "gap_continuation_candidate": false,
-        "outside_day": false
+        "outside_day": true
       },
       "engulfing": "none",
       "squeeze": {
-        "status": "weak",
-        "momentum": 5.8826,
-        "momentum_increasing": false
+        "status": "none",
+        "momentum": -11.8678,
+        "momentum_increasing": true
       },
       "vwap": {
-        "vwap": 429.35,
-        "above_vwap": true,
-        "distance_pct": 1.49
+        "vwap": 421.8,
+        "above_vwap": false,
+        "distance_pct": -1.98
       },
       "rsi_divergence": {
         "signal": "none",
         "description": "No divergence"
       },
       "eod_outcome": {
-        "orb_high": 433.57,
-        "orb_low": 421.76,
-        "orb_breached_up": true,
+        "orb_high": 439.19,
+        "orb_low": 422.89,
+        "orb_breached_up": false,
         "orb_breached_down": true,
         "orb_breached": true,
-        "orb_direction": "up",
+        "orb_direction": "down",
         "orb_hit_t1": false,
         "gap_filled": true,
-        "day_range": 16.24,
-        "day_range_pct": 3.87,
-        "day_atr_multiple": 0.56
+        "day_range": 26.08,
+        "day_range_pct": 6.31,
+        "day_atr_multiple": 0.92
       },
       "prior_setups": [],
-      "adr_20d": 20.01,
-      "adr_8d": 13.79,
-      "prev_range": 12.13,
-      "day_type": "normal",
+      "adr_20d": 19.88,
+      "adr_8d": 13.51,
+      "prev_range": 16.24,
+      "day_type": "outside",
       "premarket": {
-        "high": 425.45,
-        "low": 421.46,
-        "close": 422.46
+        "high": 434.52,
+        "low": 426.64,
+        "close": 427.05
       },
       "last_hour": {
-        "high": 436.11,
-        "low": 419.87,
-        "close": 435.75
+        "high": 419.7,
+        "low": 413.12,
+        "close": 413.45
       }
     },
     "BTC": {
-      "date": "2026-12-10",
-      "open": 50426.25,
-      "high": 50426.25,
-      "low": 47888.72,
-      "close": 47705.86,
-      "volume": 41153400832,
+      "date": "2026-12-11",
+      "open": 46875.61,
+      "high": 47393.34,
+      "low": 46462.08,
+      "close": 46567.0,
+      "volume": 29156786176,
       "volume_above_20d": false,
-      "atr_14": 3956.53,
-      "atr_20d_avg": 3447.62,
+      "atr_14": 4057.99,
+      "atr_20d_avg": 3452.69,
       "atr_above_avg": true,
       "preopen": {
-        "prior_close": 47297.52,
-        "rsi_14": 25.6,
-        "macd_histogram": 312.7935,
+        "prior_close": 50420.13,
+        "rsi_14": 34.7,
+        "macd_histogram": 313.8525,
         "above_ma_20": false,
         "volume_above_20d": false,
-        "pm_range_active": false,
+        "pm_range_active": true,
         "squeeze": {
-          "status": "normal",
-          "momentum": 280.0798,
+          "status": "weak",
+          "momentum": -665.8803,
           "momentum_increasing": false
         },
         "rsi_divergence": {
-          "signal": "bearish",
-          "description": "Price HH, RSI LH"
+          "signal": "none",
+          "description": "No divergence"
         },
-        "atr_14": 3823.3
+        "atr_14": 3893.36
       },
-      "rsi_14": 31.1,
-      "macd_line": 5976.832,
-      "macd_signal": 5461.413,
-      "macd_histogram": 515.419,
-      "ma_20": 55031.68,
+      "rsi_14": 29.8,
+      "macd_line": 6061.1919,
+      "macd_signal": 5478.285,
+      "macd_histogram": 582.9069,
+      "ma_20": 54974.74,
       "above_ma_20": false,
-      "gap_pct": 0.01,
-      "gap_type": "none",
-      "gap_significant": false,
-      "gap_strong": false,
+      "gap_pct": -7.03,
+      "gap_type": "down",
+      "gap_significant": true,
+      "gap_strong": true,
       "median_overnight_gap": null,
       "outside_day": false,
       "outside_day_direction": "none",
       "patterns": {
         "orb_qualified": false,
-        "gap_fill_candidate": false,
-        "gap_continuation_candidate": false,
+        "gap_fill_candidate": true,
+        "gap_continuation_candidate": true,
         "outside_day": false
       },
       "engulfing": "none",
       "squeeze": {
         "status": "none",
-        "momentum": -1464.557,
-        "momentum_increasing": false
+        "momentum": -839.6492,
+        "momentum_increasing": true
       },
       "vwap": {
         "vwap": null,
@@ -529,14 +565,14 @@
         "orb_direction": "none",
         "orb_hit_t1": false,
         "gap_filled": false,
-        "day_range": 2537.53,
-        "day_range_pct": 5.3,
-        "day_atr_multiple": 0.64
+        "day_range": 931.26,
+        "day_range_pct": 2.0,
+        "day_atr_multiple": 0.23
       },
       "prior_setups": [],
-      "adr_20d": 3806.97,
-      "adr_8d": 4827.07,
-      "prev_range": 1948.67,
+      "adr_20d": 3886.06,
+      "adr_8d": 5077.58,
+      "prev_range": 4218.29,
       "day_type": "normal",
       "premarket": {
         "high": null,
@@ -550,57 +586,57 @@
       }
     },
     "ETH": {
-      "date": "2026-12-10",
-      "open": 1509.8,
-      "high": 1509.8,
-      "low": 1459.24,
-      "close": 1457.24,
-      "volume": 13968037888,
+      "date": "2026-12-11",
+      "open": 1447.97,
+      "high": 1462.54,
+      "low": 1440.67,
+      "close": 1441.34,
+      "volume": 9155668992,
       "volume_above_20d": false,
-      "atr_14": 112.37,
-      "atr_20d_avg": 108.4,
+      "atr_14": 113.68,
+      "atr_20d_avg": 108.47,
       "atr_above_avg": true,
       "preopen": {
-        "prior_close": 1428.83,
-        "rsi_14": 28.4,
-        "macd_histogram": -17.371,
+        "prior_close": 1509.61,
+        "rsi_14": 36.9,
+        "macd_histogram": -15.62,
         "above_ma_20": false,
         "volume_above_20d": false,
-        "pm_range_active": false,
+        "pm_range_active": true,
         "squeeze": {
           "status": "weak",
-          "momentum": -10.3307,
-          "momentum_increasing": false
+          "momentum": -5.8293,
+          "momentum_increasing": true
         },
         "rsi_divergence": {
           "signal": "none",
           "description": "No divergence"
         },
-        "atr_14": 109.52
+        "atr_14": 112.97
       },
-      "rsi_14": 34.1,
-      "macd_line": 109.0523,
-      "macd_signal": 119.4869,
-      "macd_histogram": -10.4346,
-      "ma_20": 1586.0,
+      "rsi_14": 33.3,
+      "macd_line": 110.2301,
+      "macd_signal": 119.7224,
+      "macd_histogram": -9.4924,
+      "ma_20": 1585.21,
       "above_ma_20": false,
-      "gap_pct": 0.01,
-      "gap_type": "none",
-      "gap_significant": false,
-      "gap_strong": false,
+      "gap_pct": -4.08,
+      "gap_type": "down",
+      "gap_significant": true,
+      "gap_strong": true,
       "median_overnight_gap": null,
       "outside_day": false,
       "outside_day_direction": "none",
       "patterns": {
         "orb_qualified": false,
-        "gap_fill_candidate": false,
-        "gap_continuation_candidate": false,
+        "gap_fill_candidate": true,
+        "gap_continuation_candidate": true,
         "outside_day": false
       },
       "engulfing": "none",
       "squeeze": {
-        "status": "normal",
-        "momentum": -31.0675,
+        "status": "strong",
+        "momentum": -18.7983,
         "momentum_increasing": false
       },
       "vwap": {
@@ -621,14 +657,14 @@
         "orb_direction": "none",
         "orb_hit_t1": false,
         "gap_filled": false,
-        "day_range": 50.56,
-        "day_range_pct": 3.46,
-        "day_atr_multiple": 0.45
+        "day_range": 21.87,
+        "day_range_pct": 1.52,
+        "day_atr_multiple": 0.19
       },
       "prior_setups": [],
-      "adr_20d": 113.12,
-      "adr_8d": 135.92,
-      "prev_range": 58.68,
+      "adr_20d": 115.99,
+      "adr_8d": 143.9,
+      "prev_range": 137.17,
       "day_type": "outside",
       "premarket": {
         "high": null,
@@ -642,118 +678,130 @@
       }
     },
     "GLD": {
-      "date": "2026-12-09",
-      "open": 346.72,
-      "high": 352.91,
-      "low": 340.45,
-      "close": 352.71,
-      "volume": 13644000,
-      "volume_above_20d": true,
-      "atr_14": 8.43,
-      "atr_20d_avg": 8.12,
-      "atr_above_avg": false,
+      "date": "2026-12-10",
+      "open": 346.67,
+      "high": 347.57,
+      "low": 338.03,
+      "close": 338.14,
+      "volume": 10950000,
+      "volume_above_20d": false,
+      "atr_14": 9.04,
+      "atr_20d_avg": 8.22,
+      "atr_above_avg": true,
       "preopen": {
-        "prior_close": 344.61,
-        "rsi_14": 47.0,
-        "macd_histogram": -1.8629,
+        "prior_close": 352.71,
+        "rsi_14": 53.1,
+        "macd_histogram": -4.3691,
         "above_ma_20": true,
-        "volume_above_20d": false,
-        "pm_range_active": false,
+        "volume_above_20d": true,
+        "pm_range_active": true,
         "squeeze": {
           "status": "strong",
-          "momentum": -6.5946,
+          "momentum": 1.5693,
           "momentum_increasing": false
         },
         "rsi_divergence": {
-          "signal": "bearish",
-          "description": "Price HH, RSI LH"
+          "signal": "none",
+          "description": "No divergence"
         },
-        "atr_14": 8.37
+        "atr_14": 8.43
       },
-      "rsi_14": 53.1,
-      "macd_line": 10.7817,
-      "macd_signal": 15.1508,
-      "macd_histogram": -4.3691,
-      "ma_20": 341.6,
-      "above_ma_20": true,
-      "gap_pct": 0.61,
-      "gap_type": "up",
+      "rsi_14": 43.4,
+      "macd_line": 7.8629,
+      "macd_signal": 13.6932,
+      "macd_histogram": -5.8304,
+      "ma_20": 340.25,
+      "above_ma_20": false,
+      "gap_pct": -1.71,
+      "gap_type": "down",
       "gap_significant": true,
-      "gap_strong": false,
-      "median_overnight_gap": 2.29,
-      "outside_day": true,
-      "outside_day_direction": "up",
+      "gap_strong": true,
+      "median_overnight_gap": 2.75,
+      "outside_day": false,
+      "outside_day_direction": "none",
       "patterns": {
         "orb_qualified": false,
         "gap_fill_candidate": true,
-        "gap_continuation_candidate": false,
-        "outside_day": true
+        "gap_continuation_candidate": true,
+        "outside_day": false
       },
       "engulfing": "none",
       "squeeze": {
-        "status": "strong",
-        "momentum": 0.8084,
+        "status": "none",
+        "momentum": -8.9373,
         "momentum_increasing": false
       },
       "vwap": {
-        "vwap": 346.82,
-        "above_vwap": true,
-        "distance_pct": 1.71
+        "vwap": 342.14,
+        "above_vwap": false,
+        "distance_pct": -1.15
       },
       "rsi_divergence": {
         "signal": "none",
         "description": "No divergence"
       },
       "eod_outcome": {
-        "orb_high": 349.66,
-        "orb_low": 346.42,
+        "orb_high": 347.57,
+        "orb_low": 342.8,
         "orb_breached_up": true,
         "orb_breached_down": true,
         "orb_breached": true,
-        "orb_direction": "up",
+        "orb_direction": "down",
         "orb_hit_t1": false,
-        "gap_filled": true,
-        "day_range": 12.46,
-        "day_range_pct": 3.66,
-        "day_atr_multiple": 1.48
+        "gap_filled": false,
+        "day_range": 9.54,
+        "day_range_pct": 2.82,
+        "day_atr_multiple": 1.06
       },
-      "prior_setups": [],
-      "adr_20d": 5.29,
-      "adr_8d": 4.25,
-      "prev_range": 3.83,
-      "day_type": "outside",
+      "prior_setups": [
+        {
+          "pattern": "Outside Day",
+          "direction": "up",
+          "entry": 352.91,
+          "stop": 340.45,
+          "t1": 371.6,
+          "triggered": false,
+          "stop_hit": false,
+          "hit_t1": false,
+          "hit_t2": false
+        }
+      ],
+      "adr_20d": 5.71,
+      "adr_8d": 5.4,
+      "prev_range": 12.46,
+      "day_type": "normal",
       "premarket": {
-        "high": 346.65,
-        "low": 345.4,
-        "close": 346.49
+        "high": 351.0,
+        "low": 345.1,
+        "close": 345.3
       },
       "last_hour": {
-        "high": 352.91,
-        "low": 342.81,
-        "close": 352.77
+        "high": 339.14,
+        "low": 338.03,
+        "close": 338.19
       }
     },
     "SLV": {
-      "date": "2026-12-09",
-      "open": 41.36,
-      "high": 42.55,
-      "low": 40.29,
-      "close": 42.51,
-      "volume": 29701600,
-      "volume_above_20d": true,
-      "atr_14": 1.83,
-      "atr_20d_avg": 1.74,
+      "date": "2026-12-10",
+      "open": 40.93,
+      "high": 41.14,
+      "low": 39.25,
+      "close": 39.27,
+      "volume": 25816300,
+      "volume_above_20d": false,
+      "atr_14": 1.96,
+      "atr_20d_avg": 1.77,
       "atr_above_avg": true,
       "preopen": {
-        "prior_close": 40.72,
-        "rsi_14": 42.8,
-        "macd_histogram": -0.6193,
-        "above_ma_20": false,
-        "volume_above_20d": false,
+        "prior_close": 42.51,
+        "rsi_14": 49.5,
+        "macd_histogram": -1.0802,
+        "above_ma_20": true,
+        "volume_above_20d": true,
         "pm_range_active": true,
         "squeeze": {
-          "status": "strong",
-          "momentum": -0.3753,
+          "status": "normal",
+          "momentum": 0.4933,
           "momentum_increasing": false
         },
         "rsi_divergence": {
@@ -762,173 +810,251 @@
         },
         "atr_14": 1.83
       },
-      "rsi_14": 49.5,
-      "macd_line": 2.2106,
-      "macd_signal": 3.2908,
-      "macd_histogram": -1.0802,
-      "ma_20": 40.8,
-      "above_ma_20": true,
-      "gap_pct": 1.57,
-      "gap_type": "up",
+      "rsi_14": 40.3,
+      "macd_line": 1.6691,
+      "macd_signal": 2.9664,
+      "macd_histogram": -1.2974,
+      "ma_20": 40.43,
+      "above_ma_20": false,
+      "gap_pct": -3.72,
+      "gap_type": "down",
       "gap_significant": true,
-      "gap_strong": false,
-      "median_overnight_gap": 0.95,
-      "outside_day": true,
-      "outside_day_direction": "up",
+      "gap_strong": true,
+      "median_overnight_gap": 1.01,
+      "outside_day": false,
+      "outside_day_direction": "none",
       "patterns": {
         "orb_qualified": false,
         "gap_fill_candidate": true,
-        "gap_continuation_candidate": false,
-        "outside_day": true
+        "gap_continuation_candidate": true,
+        "outside_day": false
       },
       "engulfing": "none",
       "squeeze": {
-        "status": "normal",
-        "momentum": 0.3229,
-        "momentum_increasing": false
+        "status": "none",
+        "momentum": -1.6949,
+        "momentum_increasing": true
       },
       "vwap": {
-        "vwap": 41.38,
-        "above_vwap": true,
-        "distance_pct": 2.78
+        "vwap": 40.13,
+        "above_vwap": false,
+        "distance_pct": -2.11
       },
       "rsi_divergence": {
         "signal": "none",
         "description": "No divergence"
       },
       "eod_outcome": {
-        "orb_high": 41.95,
-        "orb_low": 41.36,
-        "orb_breached_up": true,
+        "orb_high": 41.14,
+        "orb_low": 40.08,
+        "orb_breached_up": false,
         "orb_breached_down": true,
         "orb_breached": true,
-        "orb_direction": "up",
+        "orb_direction": "down",
         "orb_hit_t1": false,
-        "gap_filled": true,
-        "day_range": 2.26,
-        "day_range_pct": 5.61,
-        "day_atr_multiple": 1.23
+        "gap_filled": false,
+        "day_range": 1.89,
+        "day_range_pct": 4.82,
+        "day_atr_multiple": 0.97
       },
-      "prior_setups": [],
-      "adr_20d": 1.07,
-      "adr_8d": 0.82,
-      "prev_range": 0.71,
-      "day_type": "outside",
+      "prior_setups": [
+        {
+          "pattern": "Outside Day",
+          "direction": "up",
+          "entry": 42.55,
+          "stop": 40.29,
+          "t1": 45.94,
+          "triggered": false,
+          "stop_hit": false,
+          "hit_t1": false,
+          "hit_t2": false
+        }
+      ],
+      "adr_20d": 1.14,
+      "adr_8d": 1.01,
+      "prev_range": 2.26,
+      "day_type": "normal",
       "premarket": {
-        "high": 41.4,
-        "low": 40.8,
-        "close": 41.37
+        "high": 42.19,
+        "low": 40.74,
+        "close": 40.77
       },
       "last_hour": {
-        "high": 42.55,
-        "low": 40.6,
-        "close": 42.53
+        "high": 39.58,
+        "low": 39.25,
+        "close": 39.28
       }
     },
     "USO": {
-      "date": "2026-12-09",
-      "open": 137.96,
-      "high": 138.96,
-      "low": 136.23,
-      "close": 137.22,
-      "volume": 1853900,
+      "date": "2026-12-10",
+      "open": 138.16,
+      "high": 138.67,
+      "low": 136.29,
+      "close": 136.33,
+      "volume": 1433100,
       "volume_above_20d": false,
-      "atr_14": 4.21,
-      "atr_20d_avg": 5.08,
+      "atr_14": 4.14,
+      "atr_20d_avg": 4.98,
       "atr_above_avg": true,
       "preopen": {
-        "prior_close": 137.17,
-        "rsi_14": 42.9,
-        "macd_histogram": -2.764,
+        "prior_close": 137.22,
+        "rsi_14": 43.0,
+        "macd_histogram": -3.1866,
         "above_ma_20": false,
         "volume_above_20d": false,
         "pm_range_active": true,
         "squeeze": {
-          "status": "normal",
-          "momentum": 0.3182,
-          "momentum_increasing": false
+          "status": "strong",
+          "momentum": 0.0586,
+          "momentum_increasing": true
         },
         "rsi_divergence": {
           "signal": "none",
           "description": "No divergence"
         },
-        "atr_14": 4.39
+        "atr_14": 4.21
       },
-      "rsi_14": 43.0,
-      "macd_line": 2.8453,
-      "macd_signal": 6.0319,
-      "macd_histogram": -3.1866,
-      "ma_20": 139.44,
+      "rsi_14": 42.0,
+      "macd_line": 2.2155,
+      "macd_signal": 5.2686,
+      "macd_histogram": -3.0531,
+      "ma_20": 139.18,
       "above_ma_20": false,
-      "gap_pct": 0.58,
+      "gap_pct": 0.69,
       "gap_type": "up",
-      "gap_significant": false,
+      "gap_significant": true,
       "gap_strong": false,
       "median_overnight_gap": 1.88,
       "outside_day": false,
       "outside_day_direction": "none",
       "patterns": {
         "orb_qualified": false,
-        "gap_fill_candidate": false,
+        "gap_fill_candidate": true,
         "gap_continuation_candidate": false,
         "outside_day": false
       },
       "engulfing": "none",
       "squeeze": {
-        "status": "strong",
-        "momentum": -0.2367,
+        "status": "normal",
+        "momentum": -1.4049,
         "momentum_increasing": false
       },
       "vwap": {
-        "vwap": 137.43,
+        "vwap": 137.2,
         "above_vwap": false,
-        "distance_pct": -0.15
+        "distance_pct": -0.59
       },
       "rsi_divergence": {
         "signal": "none",
         "description": "No divergence"
       },
       "eod_outcome": {
-        "orb_high": 138.96,
-        "orb_low": 137.96,
-        "orb_breached_up": true,
+        "orb_high": 138.67,
+        "orb_low": 137.15,
+        "orb_breached_up": false,
         "orb_breached_down": true,
         "orb_breached": true,
         "orb_direction": "down",
         "orb_hit_t1": false,
         "gap_filled": true,
-        "day_range": 2.73,
-        "day_range_pct": 2.0,
-        "day_atr_multiple": 0.65
+        "day_range": 2.38,
+        "day_range_pct": 1.75,
+        "day_atr_multiple": 0.57
       },
       "prior_setups": [],
-      "adr_20d": 3.61,
+      "adr_20d": 3.54,
       "adr_8d": 3.02,
-      "prev_range": 1.83,
-      "day_type": "normal",
+      "prev_range": 2.73,
+      "day_type": "inside",
       "premarket": {
-        "high": 138.4,
-        "low": 137.48,
-        "close": 138.19
+        "high": 138.64,
+        "low": 137.69,
+        "close": 138.14
       },
       "last_hour": {
-        "high": 137.24,
-        "low": 136.23,
-        "close": 137.23
+        "high": 136.91,
+        "low": 136.31,
+        "close": 136.39
       }
     }
   },
   "active_patterns": [
     {
       "symbol": "SPY",
+      "pattern": "ORB + Gap Continuation",
+      "direction": "down",
+      "notes": "Range 12.18 \u00b7 Gap -0.94% \u00b7 6.79 pts \u00b7 1.7\u00d7 median \u00b7 Trending",
+      "levels": {
+        "orb_high": 725.58,
+        "orb_low": 713.4,
+        "t1_up": 747.84,
+        "t1_down": 691.14,
+        "t2_up": 755.26,
+        "t2_down": 683.72,
+        "atr": 14.84,
+        "prev_close": 724.75,
+        "today_open": 717.96,
+        "t1_continuation": 695.7,
+        "t2_continuation": 688.28
+      },
+      "outcome": {
+        "next_day": false,
+        "breached": true,
+        "direction": "down",
+        "hit_t1": false,
+        "filled": true,
+        "hit_t1_continuation": false,
+        "hit_t2_continuation": false
+      },
+      "keys": [
+        "orb",
+        "gap_continuation"
+      ],
+      "regime_match": true,
+      "confluence": {
+        "score": 5,
+        "max": 8,
+        "checks": {
+          "Volume > 20d avg (daily)": false,
+          "PM range active": true,
+          "RSI extreme (daily)": false,
+          "MACD aligned (daily)": true,
+          "MA(20) aligned (daily)": true,
+          "Day A or A+": true,
+          "Regime matches": true,
+          "Squeeze aligned (hourly)": false
+        }
+      },
+      "qualifies": true,
+      "sizing": {
+        "day_factor": 1.0,
+        "confluence_factor": 0.75,
+        "effective_pct": 75.0,
+        "tier_label": "75% Size"
+      },
+      "plan": {
+        "stop_atr": 1.0,
+        "t1_atr": 1.5,
+        "t2_atr": 2.0,
+        "stop_distance": 14.94,
+        "t1_distance": 22.41,
+        "t2_distance": 29.88,
+        "entry": null,
+        "stop": null,
+        "t1": null,
+        "t2": null
+      }
+    },
+    {
+      "symbol": "QQQ",
       "pattern": "ORB + Gap Fill",
       "direction": "up",
-      "notes": "Entry: ORB breakout \u00b7 Gap -0.30% \u00b7 2.14 pts \u00b7 0.5\u00d7 median \u00b7 Trending",
+      "notes": "Entry: ORB breakout \u00b7 Gap -1.07% \u00b7 6.98 pts \u00b7 1.1\u00d7 median \u00b7 Trending",
       "levels": {
-        "prev_close": 724.36,
-        "today_open": 722.22,
-        "fill_target": 724.36,
-        "atr": 14.94,
+        "prev_close": 653.69,
+        "today_open": 646.71,
+        "fill_target": 653.69,
+        "atr": 20.03,
         "entry": "ORB breakout at open"
       },
       "outcome": {
@@ -941,7 +1067,7 @@
       ],
       "regime_match": true,
       "confluence": {
-        "score": 2,
+        "score": 4,
         "max": 8,
         "checks": {
           "Volume > 20d avg (daily)": false,
@@ -949,25 +1075,25 @@
           "RSI extreme (daily)": false,
           "MACD aligned (daily)": false,
           "MA(20) aligned (daily)": false,
-          "Day A or A+": false,
+          "Day A or A+": true,
           "Regime matches": true,
-          "Squeeze aligned (hourly)": false
+          "Squeeze aligned (hourly)": true
         }
       },
-      "qualifies": false,
+      "qualifies": true,
       "sizing": {
-        "day_factor": 0.5,
-        "confluence_factor": 0.0,
-        "effective_pct": 0.0,
-        "tier_label": null
+        "day_factor": 1.0,
+        "confluence_factor": 0.75,
+        "effective_pct": 75.0,
+        "tier_label": "75% Size"
       },
       "plan": {
         "stop_atr": 1.0,
         "t1_atr": 1.5,
         "t2_atr": 2.0,
-        "stop_distance": 14.6,
-        "t1_distance": 21.9,
-        "t2_distance": 29.2,
+        "stop_distance": 20.49,
+        "t1_distance": 30.73,
+        "t2_distance": 40.98,
         "entry": null,
         "stop": null,
         "t1": null,
@@ -975,183 +1101,27 @@
       }
     },
     {
-      "symbol": "SPY",
-      "pattern": "Outside Day",
-      "direction": "up",
-      "notes": "Close upper 25%: 724.75",
-      "levels": {
-        "entry": 727.64,
-        "stop": 714.55,
-        "t1": 747.28,
-        "range_size": 13.09,
-        "atr": 14.94
-      },
-      "outcome": {
-        "next_day": true,
-        "note": "Enter above $727.64 next session"
-      },
-      "keys": [
-        "outside_day"
-      ],
-      "regime_match": false,
-      "confluence": {
-        "score": 1,
-        "max": 8,
-        "checks": {
-          "Volume > 20d avg (daily)": false,
-          "PM range active": true,
-          "RSI extreme (daily)": false,
-          "MACD aligned (daily)": false,
-          "MA(20) aligned (daily)": false,
-          "Day A or A+": false,
-          "Regime matches": false,
-          "Squeeze aligned (hourly)": false
-        }
-      },
-      "qualifies": false,
-      "sizing": {
-        "day_factor": 0.5,
-        "confluence_factor": 0.0,
-        "effective_pct": 0.0,
-        "tier_label": null
-      },
-      "plan": {
-        "stop_atr": 1.0,
-        "t1_atr": 1.5,
-        "t2_atr": 2.0,
-        "stop_distance": 14.6,
-        "t1_distance": 21.9,
-        "t2_distance": 29.2,
-        "entry": 727.64,
-        "stop": 713.04,
-        "t1": 749.54,
-        "t2": 756.84
-      }
-    },
-    {
       "symbol": "QQQ",
       "pattern": "Outside Day",
-      "direction": "up",
-      "notes": "Close upper 25%: 653.69",
+      "direction": "down",
+      "notes": "Close lower 25%: 632.60",
       "levels": {
-        "entry": 655.39,
-        "stop": 641.4,
-        "t1": 676.37,
-        "range_size": 13.99,
-        "atr": 20.49
+        "entry": 631.66,
+        "stop": 657.43,
+        "t1": 593.0,
+        "range_size": 25.77,
+        "atr": 20.03
       },
       "outcome": {
         "next_day": true,
-        "note": "Enter above $655.39 next session"
+        "note": "Enter below $631.66 next session"
       },
       "keys": [
         "outside_day"
       ],
       "regime_match": false,
       "confluence": {
-        "score": 0,
-        "max": 8,
-        "checks": {
-          "Volume > 20d avg (daily)": false,
-          "PM range active": false,
-          "RSI extreme (daily)": false,
-          "MACD aligned (daily)": false,
-          "MA(20) aligned (daily)": false,
-          "Day A or A+": false,
-          "Regime matches": false,
-          "Squeeze aligned (hourly)": false
-        }
-      },
-      "qualifies": false,
-      "sizing": {
-        "day_factor": 0.5,
-        "confluence_factor": 0.0,
-        "effective_pct": 0.0,
-        "tier_label": null
-      },
-      "plan": {
-        "stop_atr": 1.0,
-        "t1_atr": 1.5,
-        "t2_atr": 2.0,
-        "stop_distance": 20.18,
-        "t1_distance": 30.27,
-        "t2_distance": 40.36,
-        "entry": 655.39,
-        "stop": 635.21,
-        "t1": 685.66,
-        "t2": 695.75
-      }
-    },
-    {
-      "symbol": "IWM",
-      "pattern": "Outside Day",
-      "direction": "up",
-      "notes": "Close upper 25%: 272.44",
-      "levels": {
-        "entry": 273.32,
-        "stop": 268.42,
-        "t1": 280.67,
-        "range_size": 4.9,
-        "atr": 5.37
-      },
-      "outcome": {
-        "next_day": true,
-        "note": "Enter above $273.32 next session"
-      },
-      "keys": [
-        "outside_day"
-      ],
-      "regime_match": false,
-      "confluence": {
-        "score": 0,
-        "max": 8,
-        "checks": {
-          "Volume > 20d avg (daily)": false,
-          "PM range active": false,
-          "RSI extreme (daily)": false,
-          "MACD aligned (daily)": false,
-          "MA(20) aligned (daily)": false,
-          "Day A or A+": false,
-          "Regime matches": false,
-          "Squeeze aligned (hourly)": false
-        }
-      },
-      "qualifies": false,
-      "sizing": {
-        "day_factor": 0.5,
-        "confluence_factor": 0.0,
-        "effective_pct": 0.0,
-        "tier_label": null
-      },
-      "plan": {
-        "stop_atr": 1.0,
-        "t1_atr": 1.5,
-        "t2_atr": 2.0,
-        "stop_distance": 5.34,
-        "t1_distance": 8.01,
-        "t2_distance": 10.68,
-        "entry": 273.32,
-        "stop": 267.98,
-        "t1": 281.33,
-        "t2": 284.0
-      }
-    },
-    {
-      "symbol": "SMH",
-      "pattern": "ORB",
-      "direction": "watch",
-      "notes": "Trending regime \u00b7 PM range active \u00b7 no gap",
-      "levels": {},
-      "outcome": {
-        "no_trade": true,
-        "reason": "Range < 0.75\u00d7 ATR"
-      },
-      "keys": [
-        "orb"
-      ],
-      "regime_match": true,
-      "confluence": {
-        "score": 5,
+        "score": 4,
         "max": 8,
         "checks": {
           "Volume > 20d avg (daily)": false,
@@ -1159,25 +1129,83 @@
           "RSI extreme (daily)": false,
           "MACD aligned (daily)": true,
           "MA(20) aligned (daily)": true,
-          "Day A or A+": false,
-          "Regime matches": true,
-          "Squeeze aligned (hourly)": true
+          "Day A or A+": true,
+          "Regime matches": false,
+          "Squeeze aligned (hourly)": false
         }
       },
       "qualifies": true,
       "sizing": {
-        "day_factor": 0.5,
+        "day_factor": 1.0,
         "confluence_factor": 0.75,
-        "effective_pct": 37.5,
+        "effective_pct": 75.0,
         "tier_label": "75% Size"
       },
       "plan": {
         "stop_atr": 1.0,
         "t1_atr": 1.5,
         "t2_atr": 2.0,
-        "stop_distance": 28.82,
-        "t1_distance": 43.23,
-        "t2_distance": 57.64,
+        "stop_distance": 20.49,
+        "t1_distance": 30.73,
+        "t2_distance": 40.98,
+        "entry": 631.66,
+        "stop": 652.15,
+        "t1": 600.92,
+        "t2": 590.68
+      }
+    },
+    {
+      "symbol": "IWM",
+      "pattern": "ORB + Gap Continuation",
+      "direction": "down",
+      "notes": "Entry: ORB breakout \u00b7 Gap -0.99% \u00b7 2.71 pts \u00b7 2.9\u00d7 median \u00b7 Trending",
+      "levels": {
+        "prev_close": 272.44,
+        "today_open": 269.73,
+        "t1_continuation": 261.62,
+        "t2_continuation": 258.92,
+        "atr": 5.41,
+        "entry": "ORB breakout at open"
+      },
+      "outcome": {
+        "next_day": false,
+        "filled": false,
+        "hit_t1_continuation": false,
+        "hit_t2_continuation": false
+      },
+      "keys": [
+        "orb",
+        "gap_continuation"
+      ],
+      "regime_match": true,
+      "confluence": {
+        "score": 5,
+        "max": 8,
+        "checks": {
+          "Volume > 20d avg (daily)": true,
+          "PM range active": true,
+          "RSI extreme (daily)": false,
+          "MACD aligned (daily)": true,
+          "MA(20) aligned (daily)": false,
+          "Day A or A+": true,
+          "Regime matches": true,
+          "Squeeze aligned (hourly)": false
+        }
+      },
+      "qualifies": true,
+      "sizing": {
+        "day_factor": 1.0,
+        "confluence_factor": 0.75,
+        "effective_pct": 75.0,
+        "tier_label": "75% Size"
+      },
+      "plan": {
+        "stop_atr": 1.0,
+        "t1_atr": 1.5,
+        "t2_atr": 2.0,
+        "stop_distance": 5.37,
+        "t1_distance": 8.05,
+        "t2_distance": 10.74,
         "entry": null,
         "stop": null,
         "t1": null,
@@ -1185,17 +1213,24 @@
       }
     },
     {
-      "symbol": "BTC",
-      "pattern": "ORB",
-      "direction": "watch",
-      "notes": "Trending regime \u00b7 PM range active \u00b7 no gap",
-      "levels": {},
+      "symbol": "SMH",
+      "pattern": "ORB + Gap Fill",
+      "direction": "up",
+      "notes": "Entry: ORB breakout \u00b7 Gap -1.72% \u00b7 7.48 pts \u00b7 0.8\u00d7 median \u00b7 Trending",
+      "levels": {
+        "prev_close": 435.76,
+        "today_open": 428.28,
+        "fill_target": 435.76,
+        "atr": 28.32,
+        "entry": "ORB breakout at open"
+      },
       "outcome": {
-        "no_trade": true,
-        "reason": "Range < 0.75\u00d7 ATR"
+        "next_day": false,
+        "filled": true
       },
       "keys": [
-        "orb"
+        "orb",
+        "gap_fill"
       ],
       "regime_match": true,
       "confluence": {
@@ -1203,29 +1238,141 @@
         "max": 8,
         "checks": {
           "Volume > 20d avg (daily)": false,
-          "PM range active": false,
-          "RSI extreme (daily)": true,
+          "PM range active": true,
+          "RSI extreme (daily)": false,
           "MACD aligned (daily)": false,
-          "MA(20) aligned (daily)": true,
-          "Day A or A+": false,
+          "MA(20) aligned (daily)": false,
+          "Day A or A+": true,
           "Regime matches": true,
           "Squeeze aligned (hourly)": true
         }
       },
       "qualifies": true,
       "sizing": {
-        "day_factor": 0.5,
+        "day_factor": 1.0,
         "confluence_factor": 0.75,
-        "effective_pct": 37.5,
+        "effective_pct": 75.0,
         "tier_label": "75% Size"
       },
       "plan": {
         "stop_atr": 1.0,
         "t1_atr": 1.5,
         "t2_atr": 2.0,
-        "stop_distance": 3823.3,
-        "t1_distance": 5734.95,
-        "t2_distance": 7646.6,
+        "stop_distance": 28.79,
+        "t1_distance": 43.19,
+        "t2_distance": 57.58,
+        "entry": null,
+        "stop": null,
+        "t1": null,
+        "t2": null
+      }
+    },
+    {
+      "symbol": "SMH",
+      "pattern": "Outside Day",
+      "direction": "down",
+      "notes": "Close lower 25%: 413.49",
+      "levels": {
+        "entry": 413.11,
+        "stop": 439.19,
+        "t1": 373.99,
+        "range_size": 26.08,
+        "atr": 28.32
+      },
+      "outcome": {
+        "next_day": true,
+        "note": "Enter below $413.11 next session"
+      },
+      "keys": [
+        "outside_day"
+      ],
+      "regime_match": false,
+      "confluence": {
+        "score": 4,
+        "max": 8,
+        "checks": {
+          "Volume > 20d avg (daily)": false,
+          "PM range active": true,
+          "RSI extreme (daily)": false,
+          "MACD aligned (daily)": true,
+          "MA(20) aligned (daily)": true,
+          "Day A or A+": true,
+          "Regime matches": false,
+          "Squeeze aligned (hourly)": false
+        }
+      },
+      "qualifies": true,
+      "sizing": {
+        "day_factor": 1.0,
+        "confluence_factor": 0.75,
+        "effective_pct": 75.0,
+        "tier_label": "75% Size"
+      },
+      "plan": {
+        "stop_atr": 1.0,
+        "t1_atr": 1.5,
+        "t2_atr": 2.0,
+        "stop_distance": 28.79,
+        "t1_distance": 43.19,
+        "t2_distance": 57.58,
+        "entry": 413.11,
+        "stop": 441.9,
+        "t1": 369.93,
+        "t2": 355.53
+      }
+    },
+    {
+      "symbol": "BTC",
+      "pattern": "ORB + Gap Continuation",
+      "direction": "down",
+      "notes": "Entry: ORB breakout \u00b7 Gap -7.03% \u00b7 3544.52 pts \u00b7  \u00b7 Trending",
+      "levels": {
+        "prev_close": 50420.13,
+        "today_open": 46875.61,
+        "t1_continuation": 40788.62,
+        "t2_continuation": 38759.62,
+        "atr": 4057.99,
+        "entry": "ORB breakout at open"
+      },
+      "outcome": {
+        "next_day": false,
+        "filled": false,
+        "hit_t1_continuation": false,
+        "hit_t2_continuation": false
+      },
+      "keys": [
+        "orb",
+        "gap_continuation"
+      ],
+      "regime_match": true,
+      "confluence": {
+        "score": 6,
+        "max": 8,
+        "checks": {
+          "Volume > 20d avg (daily)": false,
+          "PM range active": true,
+          "RSI extreme (daily)": true,
+          "MACD aligned (daily)": false,
+          "MA(20) aligned (daily)": true,
+          "Day A or A+": true,
+          "Regime matches": true,
+          "Squeeze aligned (hourly)": true
+        }
+      },
+      "qualifies": true,
+      "sizing": {
+        "day_factor": 1.0,
+        "confluence_factor": 1.0,
+        "effective_pct": 100.0,
+        "tier_label": "Full Size"
+      },
+      "plan": {
+        "stop_atr": 1.0,
+        "t1_atr": 1.5,
+        "t2_atr": 2.0,
+        "stop_distance": 3893.36,
+        "t1_distance": 5840.04,
+        "t2_distance": 7786.72,
         "entry": null,
         "stop": null,
         "t1": null,
@@ -1234,16 +1381,26 @@
     },
     {
       "symbol": "ETH",
-      "pattern": "ORB",
-      "direction": "watch",
-      "notes": "Trending regime \u00b7 PM range active \u00b7 no gap",
-      "levels": {},
+      "pattern": "ORB + Gap Continuation",
+      "direction": "down",
+      "notes": "Entry: ORB breakout \u00b7 Gap -4.08% \u00b7 61.64 pts \u00b7  \u00b7 Trending",
+      "levels": {
+        "prev_close": 1509.61,
+        "today_open": 1447.97,
+        "t1_continuation": 1277.45,
+        "t2_continuation": 1220.61,
+        "atr": 113.68,
+        "entry": "ORB breakout at open"
+      },
       "outcome": {
-        "no_trade": true,
-        "reason": "Range < 0.75\u00d7 ATR"
+        "next_day": false,
+        "filled": false,
+        "hit_t1_continuation": false,
+        "hit_t2_continuation": false
       },
       "keys": [
-        "orb"
+        "orb",
+        "gap_continuation"
       ],
       "regime_match": true,
       "confluence": {
@@ -1251,29 +1408,29 @@
         "max": 8,
         "checks": {
           "Volume > 20d avg (daily)": false,
-          "PM range active": false,
-          "RSI extreme (daily)": true,
+          "PM range active": true,
+          "RSI extreme (daily)": false,
           "MACD aligned (daily)": true,
           "MA(20) aligned (daily)": true,
-          "Day A or A+": false,
+          "Day A or A+": true,
           "Regime matches": true,
-          "Squeeze aligned (hourly)": true
+          "Squeeze aligned (hourly)": false
         }
       },
       "qualifies": true,
       "sizing": {
-        "day_factor": 0.5,
+        "day_factor": 1.0,
         "confluence_factor": 0.75,
-        "effective_pct": 37.5,
+        "effective_pct": 75.0,
         "tier_label": "75% Size"
       },
       "plan": {
         "stop_atr": 1.0,
         "t1_atr": 1.5,
         "t2_atr": 2.0,
-        "stop_distance": 109.52,
-        "t1_distance": 164.28,
-        "t2_distance": 219.04,
+        "stop_distance": 112.97,
+        "t1_distance": 169.45,
+        "t2_distance": 225.94,
         "entry": null,
         "stop": null,
         "t1": null,
@@ -1282,51 +1439,56 @@
     },
     {
       "symbol": "GLD",
-      "pattern": "Gap Fill",
+      "pattern": "ORB + Gap Continuation",
       "direction": "down",
-      "notes": "Gap +0.61% \u00b7 2.11 pts \u00b7 0.9\u00d7 median \u00b7 Trending",
+      "notes": "Entry: ORB breakout \u00b7 Gap -1.71% \u00b7 6.04 pts \u00b7 2.2\u00d7 median \u00b7 Trending",
       "levels": {
-        "prev_close": 344.61,
-        "today_open": 346.72,
-        "fill_target": 344.61,
-        "atr": 8.43
+        "prev_close": 352.71,
+        "today_open": 346.67,
+        "t1_continuation": 333.12,
+        "t2_continuation": 328.6,
+        "atr": 9.04,
+        "entry": "ORB breakout at open"
       },
       "outcome": {
         "next_day": false,
-        "filled": true
+        "filled": false,
+        "hit_t1_continuation": false,
+        "hit_t2_continuation": false
       },
       "keys": [
-        "gap_fill"
+        "orb",
+        "gap_continuation"
       ],
       "regime_match": true,
       "confluence": {
-        "score": 3,
+        "score": 6,
         "max": 8,
         "checks": {
-          "Volume > 20d avg (daily)": false,
-          "PM range active": false,
+          "Volume > 20d avg (daily)": true,
+          "PM range active": true,
           "RSI extreme (daily)": false,
           "MACD aligned (daily)": true,
           "MA(20) aligned (daily)": false,
-          "Day A or A+": false,
+          "Day A or A+": true,
           "Regime matches": true,
           "Squeeze aligned (hourly)": true
         }
       },
       "qualifies": true,
       "sizing": {
-        "day_factor": 0.5,
-        "confluence_factor": 0.5,
-        "effective_pct": 25.0,
-        "tier_label": "50% Size"
+        "day_factor": 1.0,
+        "confluence_factor": 1.0,
+        "effective_pct": 100.0,
+        "tier_label": "Full Size"
       },
       "plan": {
         "stop_atr": 1.0,
         "t1_atr": 1.5,
         "t2_atr": 2.0,
-        "stop_distance": 8.37,
-        "t1_distance": 12.55,
-        "t2_distance": 16.74,
+        "stop_distance": 8.43,
+        "t1_distance": 12.64,
+        "t2_distance": 16.86,
         "entry": null,
         "stop": null,
         "t1": null,
@@ -1334,69 +1496,73 @@
       }
     },
     {
-      "symbol": "GLD",
-      "pattern": "Outside Day",
-      "direction": "up",
-      "notes": "Close upper 25%: 352.71",
+      "symbol": "SLV",
+      "pattern": "ORB + Gap Continuation",
+      "direction": "down",
+      "notes": "Entry: ORB breakout \u00b7 Gap -3.72% \u00b7 1.58 pts \u00b7 1.6\u00d7 median \u00b7 Trending",
       "levels": {
-        "entry": 352.91,
-        "stop": 340.45,
-        "t1": 371.6,
-        "range_size": 12.46,
-        "atr": 8.43
+        "prev_close": 42.51,
+        "today_open": 40.93,
+        "t1_continuation": 38.0,
+        "t2_continuation": 37.02,
+        "atr": 1.96,
+        "entry": "ORB breakout at open"
       },
       "outcome": {
-        "next_day": true,
-        "note": "Enter above $352.91 next session"
+        "next_day": false,
+        "filled": false,
+        "hit_t1_continuation": false,
+        "hit_t2_continuation": false
       },
       "keys": [
-        "outside_day"
+        "orb",
+        "gap_continuation"
       ],
-      "regime_match": false,
+      "regime_match": true,
       "confluence": {
-        "score": 1,
+        "score": 6,
         "max": 8,
         "checks": {
-          "Volume > 20d avg (daily)": false,
-          "PM range active": false,
+          "Volume > 20d avg (daily)": true,
+          "PM range active": true,
           "RSI extreme (daily)": false,
-          "MACD aligned (daily)": false,
-          "MA(20) aligned (daily)": true,
-          "Day A or A+": false,
-          "Regime matches": false,
-          "Squeeze aligned (hourly)": false
+          "MACD aligned (daily)": true,
+          "MA(20) aligned (daily)": false,
+          "Day A or A+": true,
+          "Regime matches": true,
+          "Squeeze aligned (hourly)": true
         }
       },
-      "qualifies": false,
+      "qualifies": true,
       "sizing": {
-        "day_factor": 0.5,
-        "confluence_factor": 0.0,
-        "effective_pct": 0.0,
-        "tier_label": null
+        "day_factor": 1.0,
+        "confluence_factor": 1.0,
+        "effective_pct": 100.0,
+        "tier_label": "Full Size"
       },
       "plan": {
         "stop_atr": 1.0,
         "t1_atr": 1.5,
         "t2_atr": 2.0,
-        "stop_distance": 8.37,
-        "t1_distance": 12.55,
-        "t2_distance": 16.74,
-        "entry": 352.91,
-        "stop": 344.54,
-        "t1": 365.47,
-        "t2": 369.65
+        "stop_distance": 1.83,
+        "t1_distance": 2.75,
+        "t2_distance": 3.66,
+        "entry": null,
+        "stop": null,
+        "t1": null,
+        "t2": null
       }
     },
     {
-      "symbol": "SLV",
+      "symbol": "USO",
       "pattern": "ORB + Gap Fill",
       "direction": "down",
-      "notes": "Entry: ORB breakout \u00b7 Gap +1.57% \u00b7 0.64 pts \u00b7 0.7\u00d7 median \u00b7 Trending",
+      "notes": "Entry: ORB breakout \u00b7 Gap +0.69% \u00b7 0.94 pts \u00b7 0.5\u00d7 median \u00b7 Trending",
       "levels": {
-        "prev_close": 40.72,
-        "today_open": 41.36,
-        "fill_target": 40.72,
-        "atr": 1.83,
+        "prev_close": 137.22,
+        "today_open": 138.16,
+        "fill_target": 137.22,
+        "atr": 4.14,
         "entry": "ORB breakout at open"
       },
       "outcome": {
@@ -1417,127 +1583,25 @@
           "RSI extreme (daily)": false,
           "MACD aligned (daily)": true,
           "MA(20) aligned (daily)": true,
-          "Day A or A+": false,
+          "Day A or A+": true,
           "Regime matches": true,
-          "Squeeze aligned (hourly)": true
-        }
-      },
-      "qualifies": true,
-      "sizing": {
-        "day_factor": 0.5,
-        "confluence_factor": 0.75,
-        "effective_pct": 37.5,
-        "tier_label": "75% Size"
-      },
-      "plan": {
-        "stop_atr": 1.0,
-        "t1_atr": 1.5,
-        "t2_atr": 2.0,
-        "stop_distance": 1.83,
-        "t1_distance": 2.75,
-        "t2_distance": 3.66,
-        "entry": null,
-        "stop": null,
-        "t1": null,
-        "t2": null
-      }
-    },
-    {
-      "symbol": "SLV",
-      "pattern": "Outside Day",
-      "direction": "up",
-      "notes": "Close upper 25%: 42.51",
-      "levels": {
-        "entry": 42.55,
-        "stop": 40.29,
-        "t1": 45.94,
-        "range_size": 2.26,
-        "atr": 1.83
-      },
-      "outcome": {
-        "next_day": true,
-        "note": "Enter above $42.55 next session"
-      },
-      "keys": [
-        "outside_day"
-      ],
-      "regime_match": false,
-      "confluence": {
-        "score": 1,
-        "max": 8,
-        "checks": {
-          "Volume > 20d avg (daily)": false,
-          "PM range active": true,
-          "RSI extreme (daily)": false,
-          "MACD aligned (daily)": false,
-          "MA(20) aligned (daily)": false,
-          "Day A or A+": false,
-          "Regime matches": false,
           "Squeeze aligned (hourly)": false
         }
       },
-      "qualifies": false,
-      "sizing": {
-        "day_factor": 0.5,
-        "confluence_factor": 0.0,
-        "effective_pct": 0.0,
-        "tier_label": null
-      },
-      "plan": {
-        "stop_atr": 1.0,
-        "t1_atr": 1.5,
-        "t2_atr": 2.0,
-        "stop_distance": 1.83,
-        "t1_distance": 2.75,
-        "t2_distance": 3.66,
-        "entry": 42.55,
-        "stop": 40.72,
-        "t1": 45.29,
-        "t2": 46.21
-      }
-    },
-    {
-      "symbol": "USO",
-      "pattern": "ORB",
-      "direction": "watch",
-      "notes": "Trending regime \u00b7 PM range active \u00b7 no gap",
-      "levels": {},
-      "outcome": {
-        "no_trade": true,
-        "reason": "Range < 0.75\u00d7 ATR"
-      },
-      "keys": [
-        "orb"
-      ],
-      "regime_match": true,
-      "confluence": {
-        "score": 5,
-        "max": 8,
-        "checks": {
-          "Volume > 20d avg (daily)": false,
-          "PM range active": true,
-          "RSI extreme (daily)": false,
-          "MACD aligned (daily)": true,
-          "MA(20) aligned (daily)": true,
-          "Day A or A+": false,
-          "Regime matches": true,
-          "Squeeze aligned (hourly)": true
-        }
-      },
       "qualifies": true,
       "sizing": {
-        "day_factor": 0.5,
+        "day_factor": 1.0,
         "confluence_factor": 0.75,
-        "effective_pct": 37.5,
+        "effective_pct": 75.0,
         "tier_label": "75% Size"
       },
       "plan": {
         "stop_atr": 1.0,
         "t1_atr": 1.5,
         "t2_atr": 2.0,
-        "stop_distance": 4.39,
-        "t1_distance": 6.58,
-        "t2_distance": 8.78,
+        "stop_distance": 4.21,
+        "t1_distance": 6.31,
+        "t2_distance": 8.42,
         "entry": null,
         "stop": null,
         "t1": null,
@@ -1563,17 +1627,17 @@
       "to": "15:55"
     }
   },
-  "session_date": "2026-12-09",
+  "session_date": "2026-12-10",
   "phase": "eod",
   "session_complete": true,
   "vix": {
-    "current": 20.73,
-    "avg_20d": 23.63,
-    "ratio": 0.88,
-    "as_of": "2026-12-09"
+    "current": 26.23,
+    "avg_20d": 24.01,
+    "ratio": 1.09,
+    "as_of": "2026-12-10"
   },
   "vol_regime": {
     "label": "Extreme",
-    "atr_percentile_1y": 95.6
+    "atr_percentile_1y": 95.2
   }
 }
